@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>슈퍼 마리오 파티 잼버리 - 게임 모드 탐험</title>
+    <!-- Google Fonts: 아이들이 좋아할 만한 동글동글한 'Jua' 폰트 사용 -->
+    <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS: 빠르고 예쁜 디자인을 위한 도구 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Jua', 'sans-serif'],
+                    },
+                    colors: {
+                        marioRed: '#E60012',
+                        marioBlue: '#0060A9',
+                        luigiGreen: '#43B047',
+                        peachPink: '#FF9EBB',
+                        coinYellow: '#FFDE00',
+                        bowserDark: '#2D2D2D',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-image: radial-gradient(#ffffff 20%, #f0f9ff 20%);
+            background-position: 0 0;
+            background-size: 50px 50px;
+        }
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .star-icon {
+            animation: spin 4s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 antialiased min-h-screen flex flex-col">
+
+    <!-- Header Section -->
+    <header class="bg-marioRed text-white py-6 shadow-lg border-b-8 border-yellow-400">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl mb-2 drop-shadow-md">🍄 슈퍼 마리오 파티 잼버리 ⭐</h1>
+            <p class="text-xl md:text-2xl text-yellow-200">신나는 파티가 시작됩니다! 어떤 게임을 해볼까요?</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8 flex-grow">
+        
+        <!-- Intro Message -->
+        <div class="bg-white rounded-3xl p-6 mb-10 shadow-xl border-4 border-marioBlue max-w-4xl mx-auto text-center relative overflow-hidden">
+            <div class="absolute top-0 right-0 p-4 opacity-20 transform rotate-12">
+                <span class="text-9xl">🎉</span>
+            </div>
+            <h2 class="text-3xl text-marioBlue mb-4">🎈 환영합니다, 꼬마 파티 플래너 여러분!</h2>
+            <p class="text-xl leading-relaxed">
+                이곳은 <strong>'슈퍼 마리오 파티 잼버리'</strong>의 모든 놀거리가 모인 보물 지도예요.<br>
+                주사위를 굴리는 모험부터, 땀나는 운동, 그리고 거대 쿠파와의 대결까지!<br>
+                아래 카드들을 살펴보고 가장 마음에 드는 모험을 골라보세요.
+            </p>
+        </div>
+
+        <!-- Game Modes Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+
+            <!-- 1. Mario Party Mode -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-lg border-b-8 border-marioRed card-hover transition-all duration-300">
+                <div class="bg-marioRed p-4 flex justify-between items-center text-white">
+                    <h3 class="text-2xl">🎲 마리오 파티</h3>
+                    <span class="text-3xl">⭐</span>
+                </div>
+                <div class="p-6">
+                    <p class="text-gray-500 font-bold mb-2">클래식 주사위 보드게임</p>
+                    <p class="mb-4 text-lg">
+                        친구 4명이 모여 주사위를 굴리고, 별을 모으는 가장 기본적인 모드예요! 
+                        <br><span class="text-marioRed text-sm">★ 역전의 '아이템'과 '잼버리 프렌드'가 핵심!</span>
+                    </p>
+                    <div class="bg-red-50 p-4 rounded-xl border border-red-100">
+                        <h4 class="text-marioRed font-bold mb-1">💡 누구에게 추천하나요?</h4>
+                        <p>가족, 친구들과 시끌벅적하게 웃으며 즐기고 싶은 친구!</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Party Support Journey -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-lg border-b-8 border-marioBlue card-hover transition-all duration-300">
+                <div class="bg-marioBlue p-4 flex justify-between items-center text-white">
+                    <h3 class="text-2xl">🗺️ 파티 지원 여행</h3>
+                    <span class="text-3xl">🔨</span>
+                </div>
+                <div class="p-6">
+                    <p class="text-gray-500 font-bold mb-2">혼자 즐기는 모험</p>
+                    <p class="mb-4 text-lg">
+                        혼자서 섬을 돌아다니며 곤란에 처한 친구들을 도와주고 '리틀스타'를 모으세요.
+                        <br><span class="text-marioBlue text-sm">★ 보스 미니게임도 도전해보세요!</span>
+                    </p>
+                    <div class="bg-blue-50 p-4 rounded-xl border border-blue-100">
+                        <h4 class="text-marioBlue font-bold mb-1">💡 누구에게 추천하나요?</h4>
+                        <p>게임을 천천히 배우고 싶거나, 혼자만의 모험을 즐기는 친구!</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Bowser Challenge -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-lg border-b-8 border-gray-800 card-hover transition-all duration-300">
+                <div class="bg-bowserDark p-4 flex justify-between items-center text-white">
+                    <h3 class="text-2xl">🦖 쿠파 챌린지</h3>
+                    <span class="text-3xl">🔥</span>
+                </div>
+                <div class="p-6">
+                    <p class="text-gray-500 font-bold mb-2">온라인 대결 & 협동</p>
+                    <ul class="mb-4 text-lg list-disc list-inside space-y-1">
+                        <li><strong>쿠파 애슬론:</strong> 20명이 달리는 레이스!</li>
+                        <li><strong>쿠파 버스터즈:</strong> 8명이 힘을 합쳐 가짜 쿠파를 무찌르자!</li>
+                    </ul>
+                    <div class="bg-gray-100 p-4 rounded-xl border border-gray-200">
+                        <h4 class="text-gray-700 font-bold mb-1">💡 누구에게 추천하나요?</h4>
+                        <p>전 세계 친구들과 대결하거나, 힘을 합쳐 보스를 이기고 싶은 친구!</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Motion Party -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-lg border-b-8 border-luigiGreen card-hover transition-all duration-300">
+                <div class="bg-luigiGreen p-4 flex justify-between items-center text-white">
+                    <h3 class="text-2xl">👋 체감 파티</h3>
+                    <span class="text-3xl">🎵</span>
+                </div>
+                <div class="p-6">
+                    <p class="text-gray-500 font-bold mb-2">몸으로 즐기는 액션</p>
+                    <p class="mb-4 text-lg">
+                        조이콘을 흔들고 기울여요! 요리도 하고, 하늘도 날아볼까요?
+                        <br><span class="text-red-500 font-bold text-sm">⚠ 조이콘 필수 (프로콘 X)</span>
+                    </p>
+                    <div class="bg-green-50 p-4 rounded-xl border border-green-100">
+                        <h4 class="text-luigiGreen font-bold mb-1">💡 누구에게 추천하나요?</h4>
+                        <p>앉아만 있는 건 싫어! 활동적으로 몸을 움직이고 싶은 친구!</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Minigame Harbor -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-lg border-b-8 border-yellow-400 card-hover transition-all duration-300">
+                <div class="bg-yellow-400 p-4 flex justify-between items-center text-white">
+                    <h3 class="text-2xl drop-shadow-sm">🏆 미니게임 항구</h3>
+                    <span class="text-3xl">⚓</span>
+                </div>
+                <div class="p-6">
+                    <p class="text-gray-500 font-bold mb-2">미니게임 천국</p>
+                    <p class="mb-4 text-lg">
+                        복잡한 규칙은 NO! 112개 이상의 미니게임을 마음껏 골라 즐기세요.
+                        <br><span class="text-yellow-600 text-sm">★ 2:2 태그 매치, 서바이벌 대결 가능</span>
+                    </p>
+                    <div class="bg-yellow-50 p-4 rounded-xl border border-yellow-100">
+                        <h4 class="text-yellow-600 font-bold mb-1">💡 누구에게 추천하나요?</h4>
+                        <p>보드게임보다는 짧고 굵게 미니게임 실력을 뽐내고 싶은 친구!</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Wizard's Tip Section -->
+        <div class="mt-12 bg-indigo-600 text-white rounded-3xl p-8 max-w-4xl mx-auto shadow-2xl relative overflow-hidden">
+            <div class="absolute -right-10 -bottom-10 bg-indigo-500 rounded-full w-40 h-40 opacity-50"></div>
+            <h3 class="text-3xl mb-4 flex items-center">
+                <span class="text-4xl mr-2">🧙‍♂️</span> 마법사의 꿀팁!
+            </h3>
+            <ul class="space-y-3 text-lg">
+                <li class="flex items-start">
+                    <span class="bg-indigo-400 rounded-full p-1 mr-3 mt-1 text-xs">TIP 1</span>
+                    처음이라면 '마리오 파티' 모드로 친구들과 친해져 보세요.
+                </li>
+                <li class="flex items-start">
+                    <span class="bg-indigo-400 rounded-full p-1 mr-3 mt-1 text-xs">TIP 2</span>
+                    '체감 파티'를 할 때는 주변에 부딪힐 물건이 없는지 꼭 확인하세요!
+                </li>
+                <li class="flex items-start">
+                    <span class="bg-indigo-400 rounded-full p-1 mr-3 mt-1 text-xs">TIP 3</span>
+                    '잼버리 프렌드'를 얻으면 능력이 2배가 되니 꼭 노려보세요!
+                </li>
+            </ul>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-6 mt-12 text-center">
+        <p class="text-gray-400 text-sm">
+            Created for Super Mario Party Jamboree Fans<br>
+            © 2024 Party Guide by Dr.Wizard
+        </p>
+    </footer>
+
+    <script>
+        // 간단한 인터랙션: 카드를 클릭하면 살짝 강조되는 효과 (모바일 터치 대응)
+        document.querySelectorAll('.card-hover').forEach(card => {
+            card.addEventListener('click', () => {
+                // 기존 활성화 클래스 제거
+                document.querySelectorAll('.card-hover').forEach(c => c.classList.remove('ring-4', 'ring-yellow-400'));
+                // 클릭된 카드에 링 추가
+                card.classList.add('ring-4', 'ring-yellow-400');
+            });
+        });
+    </script>
+</body>
+</html>
